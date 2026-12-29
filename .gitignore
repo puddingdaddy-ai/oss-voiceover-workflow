@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# 保留 out/ 中的示范配音和字幕，忽略其他运行输出
+/out/**
+!/out/voiceover.wav
+!/out/captions.srt
+*.wav
+!/out/voiceover.wav
